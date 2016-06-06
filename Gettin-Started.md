@@ -1,4 +1,3 @@
-# Gettin Started
 When you want send a message you must build a message, and inside every messages you can add different frames.
 
 ## Messages
