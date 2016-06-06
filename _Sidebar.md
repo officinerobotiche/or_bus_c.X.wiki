@@ -2,6 +2,9 @@
 * [Getting started](Gettin-Started)
   * [Messages](Messages)
   * [Frames](Frames) 
+* [How it works](How-it-works)
+  * [Encode](Encode)
+  * [Decode a message](Decode)
 
 Main project:
 * [unav](https://github.com/officinerobotiche/uNAV.X/wiki)
