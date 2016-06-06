@@ -1,4 +1,6 @@
-# Encode and send a message
+![encoder](images/unav-encoder.png)
+
+# Example
 To send a message you have an order to follow:
 
 1. Save all frames in `packet_information_t`;
