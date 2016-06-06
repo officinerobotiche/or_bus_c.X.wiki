@@ -1,7 +1,2 @@
-Main project:
-* [unav](https://github.com/officinerobotiche/uNAV.X/wiki)
-
-Libraries:
-* [OR_BUS_C](https://github.com/officinerobotiche/or_bus_c.X/wiki)
-* [OR_KERNEL_C](https://github.com/officinerobotiche/or_kernel_c.X/wiki)
-* [OR_COMMON_C](https://github.com/officinerobotiche/or_common_c.X/wiki)
+This project is in collaboration with:
+![OR_logo](images/ORlogo_web.png)
