@@ -1,8 +1,6 @@
-# OR_BUS_C wiki!
-
 The OR_BUS_C is a list of function to build packets and messages to communicate with different boards.
 
-![ecosystem](images/unav-ecosystem.png)
+![ecosystem](https://github.com/officinerobotiche/or_bus_c.X/wiki/images/unav-ecosystem.png)
 
 With this library you can integrate this communication library in your code.
 
