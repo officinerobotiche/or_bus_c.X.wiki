@@ -1,4 +1,6 @@
-# Receive and decode a message
+![parser](images/unav-parser.png)
+
+# Example
 
 1. Wait and save all `unsigned char`
 2. Transform array of `unsigned char` in `packet_t` message
