@@ -4,7 +4,7 @@ When you want send a message you must build a message, and inside every messages
 ## Messages
 The OR_BUS_C use a message to communicate with the other boards. All messages have this specific construction.
 
-![ecosystem](https://github.com/officinerobotiche/or_bus_c.X/wiki/images/unav-messages.png)
+![ecosystem](images/unav-messages.png)
 The message have a specific construction:
 * **HEADER** - Open character;
 * **LNG** - Length of message;
@@ -15,7 +15,7 @@ The message have a specific construction:
 
 ## Frames
 Every message is a collection of frames, saved inside  **DATA** .
-![ecosystem](https://github.com/officinerobotiche/or_bus_c.X/wiki/images/unav-frame-2.png)
+![ecosystem](images/unav-frame-2.png)
 All frames have this construction:
 * **LNG** - Length of frame;
 * **OPTION** - Type of frame (Request, ACK,NACK)

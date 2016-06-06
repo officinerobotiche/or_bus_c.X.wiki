@@ -1,4 +1,4 @@
 * [Home](Home)
-* [Getting started](gettin_started)
+* [Getting started](Gettin-Started)
   * [Messages](Messages)
   * [Frames](Frames) 
