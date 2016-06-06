@@ -34,10 +34,24 @@ void decode(unsigned char received){
     }
 }
 
+/*
+ * Send message type foo
+ */
+void send_frame_foo(packet_information_t* list_send, size_t* len, packet_information_t* info) {
+    ...
+}
+
+/*
+ * Save message type foo
+ */
+void save_frame_foo(packet_information_t* list_send, size_t* len, packet_information_t* info) {
+    ...
+}
+
 void main(void){
     orb_message_init(&receive);           ///< Initialize buffer serial error
     orb_frame_init();                     ///< Initialize hash map packet
-
+    set_frame_reader(HASHMAP_FOO, &send_frame_foo, &save_frame_foo); ///< Initialize parsing reader
     ...
     ...
     ...
