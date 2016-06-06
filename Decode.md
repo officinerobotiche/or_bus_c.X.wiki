@@ -37,14 +37,16 @@ void decode(unsigned char received){
 /*
  * Send message type foo
  */
-void send_frame_foo(packet_information_t* list_send, size_t* len, packet_information_t* info) {
+void send_frame_foo(packet_information_t* list_send, 
+                          size_t* len, packet_information_t* info) {
     ...
 }
 
 /*
  * Save message type foo
  */
-void save_frame_foo(packet_information_t* list_send, size_t* len, packet_information_t* info) {
+void save_frame_foo(packet_information_t* list_send, 
+                          size_t* len, packet_information_t* info) {
     ...
 }
 
