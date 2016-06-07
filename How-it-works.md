@@ -5,6 +5,8 @@ To use this library you must know three different type of operation:
 * [Encode](Encode) - Encode different frames and send a message
 * [Decode](Decode) - Receive a message and decode all frames
 
+On [example to Encode-Decode](Example-Encode-Decode) you can use a mixed solution of encoding and deconding a message.
+
 # Frame communication
 
 When you want send one or more frames you must collect all frames in a message and send in the communication bus (ex. serial, I2C, SPI, ...).
