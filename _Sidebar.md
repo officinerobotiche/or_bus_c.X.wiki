@@ -3,6 +3,7 @@
   * [Messages](Messages)
   * [Frames](Frames) 
 * [How it works](How-it-works)
+  * [Initialization](Initialization)
   * [Encode](Encode)
   * [Decode](Decode)
 
