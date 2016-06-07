@@ -12,8 +12,8 @@ In the **DATA** we can add different [frames](Frames) and the structure for a me
 
 # Definition messages
 
-All information about length, buffer and time are defined in `packet_t` struct. With this struct the library can [encode](Encode) and [decode](Decode) all frames received.
+All information about length, buffer and time are defined in packet_t struct. With this struct the library can [encode](Encode) and [decode](Decode) all frames received.
 
-The `union _message_abstract_u` collect all tipe of [frames](Frames) available, whit this feature is easy to [decode](Decode) a generic message received.
+The union _message_abstract_u collects all tipe of [frames](Frames) available, with this feature is easy [decode](Decode) a generic message received.
 
-All definition about the packet are collected on the file [packet.h](https://github.com/officinerobotiche/or_bus_c.X/blob/develop/includes/packet/packet.h).
+All definitions on the packets are collected on the file [packet.h](https://github.com/officinerobotiche/or_bus_c.X/blob/develop/includes/packet/packet.h).
