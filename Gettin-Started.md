@@ -1,4 +1,8 @@
-When you want send a message you must build a message, and inside every messages you can add different frames.
+When you want send a [frame](Frames) you must build a [message](Messages), and inside every messages you can add different [frames](Frames).
+
+A message is a collection of different frames, in general the structure of a message or a frame are explained in:
+* [Messages](Messages)
+* [Frames](Frames)
 
 ## Messages
 The OR_BUS_C use a message to communicate with the other boards. All messages have this specific construction.
