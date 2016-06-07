@@ -6,7 +6,7 @@
   * [Initialization](Initialization)
   * [Encode](Encode)
   * [Decode](Decode)
-  * [Example Encode-Decode](Example-Encode-Decode)
+  * [Example Enc-Dec](Example-Encode-Decode)
 
 Main project:
 * [unav](https://github.com/officinerobotiche/uNAV.X/wiki)
