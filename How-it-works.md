@@ -21,7 +21,7 @@ Follow are explained the communication for this type of message:
 ## Example to Request a data
 When the board receive a **Request** the board send back another frame with:
 
-* **Data** - If the **Request** is a data
+* **Data** - If the **Request** return a data
 * **ACK** - If the **Request** is accepted
 * **NACK** - If the **Request**  there is an error
 
