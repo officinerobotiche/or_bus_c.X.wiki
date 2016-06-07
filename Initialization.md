@@ -2,7 +2,7 @@ When you use this library before you must initialise the `orb_message_init` with
 
 The role of `set_frame_reader` function initialise the function to decode when received a particolare **type** message.
 
-## Example
+# Example
 This is a example to initialise two different type of frames.
 
 ```c
