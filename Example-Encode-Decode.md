@@ -29,7 +29,9 @@ void decode(unsigned char received){
             packet_t packet = encoder(&list_data[0], len);
             //Build a message to send
             build_pkg(BufferTx, packet);
-
+            // Function to send
+            ...
+            ...
         } else {
             /// Parsing error
             ...
